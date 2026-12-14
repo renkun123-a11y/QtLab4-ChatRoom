@@ -1,0 +1,469 @@
+QWidget {
+    color: #1E293B;
+}
+
+QMainWindow {
+    background: #F3F6FB;
+}
+
+QWidget#root {
+    background: #F3F6FB;
+}
+
+QFrame#card {
+    background: #FFFFFF;
+    border: 1px solid #DCE4F0;
+    border-radius: 12px;
+}
+
+QLabel#pageTitle {
+    color: #0F172A;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+QLabel#pageSubtitle {
+    color: #64748B;
+    font-size: 12px;
+}
+
+QLabel#sectionTitle {
+    color: #0F172A;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel {
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#mutedLabel {
+    color: #64748B;
+    font-size: 12px;
+}
+
+QLabel#hintLabel {
+    color: #64748B;
+    font-size: 11px;
+}
+
+QLabel#statusLabel {
+    color: #64748B;
+    font-size: 11px;
+    padding: 4px 7px;
+}
+
+QLabel#countChip {
+    background: #EFF6FF;
+    border-radius: 8px;
+    color: #2563EB;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+}
+
+QLabel#statusPill {
+    border-radius: 11px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 11px;
+}
+
+QLabel#statusPill[state="idle"] {
+    background: #E2E8F0;
+    color: #475569;
+}
+
+QLabel#statusPill[state="running"] {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+QLabel#statusPill[state="warning"] {
+    background: #FEF3C7;
+    color: #B45309;
+}
+
+QLabel#statusPill[state="error"] {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+QLabel#onlineBadge {
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+}
+
+QLabel#onlineBadge[state="idle"] {
+    background: #E2E8F0;
+    color: #475569;
+}
+
+QLabel#onlineBadge[state="running"] {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+QFrame#noticeBar {
+    border-radius: 8px;
+    border: 1px solid #FECACA;
+    background: #FEF2F2;
+}
+
+QFrame#noticeBar[level="warning"] {
+    border-color: #FDE68A;
+    background: #FFFBEB;
+}
+
+QFrame#noticeBar[level="info"] {
+    border-color: #BFDBFE;
+    background: #EFF6FF;
+}
+
+QLabel#noticeText {
+    color: #B91C1C;
+    font-size: 12px;
+}
+
+QFrame#noticeBar[level="warning"] QLabel#noticeText {
+    color: #B45309;
+}
+
+QFrame#noticeBar[level="info"] QLabel#noticeText {
+    color: #1D4ED8;
+}
+
+QLineEdit,
+QSpinBox,
+QComboBox {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    color: #1E293B;
+    font-size: 12px;
+    min-height: 22px;
+    padding: 4px 8px;
+    selection-background-color: #2563EB;
+    selection-color: #FFFFFF;
+}
+
+QLineEdit:focus,
+QSpinBox:focus,
+QComboBox:focus {
+    border: 1px solid #2563EB;
+}
+
+QLineEdit:disabled,
+QSpinBox:disabled,
+QComboBox:disabled {
+    background: #F1F5F9;
+    color: #94A3B8;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox QAbstractItemView {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    color: #1E293B;
+    outline: 0;
+    selection-background-color: #EFF6FF;
+    selection-color: #1E293B;
+}
+
+QPushButton {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    color: #1E293B;
+    font-size: 12px;
+    font-weight: 600;
+    min-height: 20px;
+    padding: 5px 12px;
+}
+
+QPushButton:hover {
+    background: #EFF6FF;
+    border-color: #93C5FD;
+}
+
+QPushButton:pressed {
+    background: #DBEAFE;
+}
+
+QPushButton:disabled {
+    background: #F1F5F9;
+    border-color: #E2E8F0;
+    color: #94A3B8;
+}
+
+QPushButton#primaryButton,
+QPushButton#sendButton,
+QPushButton#connectButton[mode="primary"] {
+    background: #2563EB;
+    border: none;
+    color: #FFFFFF;
+}
+
+QPushButton#primaryButton:hover,
+QPushButton#sendButton:hover,
+QPushButton#connectButton[mode="primary"]:hover {
+    background: #1D4ED8;
+}
+
+QPushButton#primaryButton:pressed,
+QPushButton#sendButton:pressed,
+QPushButton#connectButton[mode="primary"]:pressed {
+    background: #1E40AF;
+}
+
+QPushButton#primaryButton:disabled,
+QPushButton#sendButton:disabled,
+QPushButton#connectButton:disabled {
+    background: #E2E8F0;
+    border: none;
+    color: #94A3B8;
+}
+
+QPushButton#dangerButton,
+QPushButton#connectButton[mode="danger"] {
+    background: #FFF5F5;
+    border: 1px solid #FCA5A5;
+    color: #DC2626;
+}
+
+QPushButton#dangerButton:hover,
+QPushButton#connectButton[mode="danger"]:hover {
+    background: #FEE2E2;
+    border-color: #F87171;
+}
+
+QPushButton#dangerButton:disabled {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    color: #94A3B8;
+}
+
+QPushButton#ghostButton {
+    background: transparent;
+    border: none;
+    color: #64748B;
+    font-weight: 500;
+    padding: 3px 7px;
+}
+
+QPushButton#ghostButton:hover {
+    background: #F1F5F9;
+    color: #334155;
+}
+
+QListWidget#userList {
+    background: transparent;
+    border: none;
+    outline: 0;
+}
+
+QListWidget#userList::item {
+    border: none;
+    padding: 0;
+}
+
+QLabel#userListEmpty {
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+QLabel#userName {
+    color: #1E293B;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#selfBadge {
+    background: #DBEAFE;
+    border-radius: 8px;
+    color: #1D4ED8;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 5px;
+}
+
+QWidget#chatEmptyPage {
+    background: #FFFFFF;
+}
+
+QLabel#emptyChat {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+QScrollArea#chatScroll {
+    background: #FFFFFF;
+    border: none;
+}
+
+QWidget#chatCanvas {
+    background: #FFFFFF;
+}
+
+QFrame#bubbleOther,
+QFrame#bubbleMine,
+QFrame#bubblePrivate,
+QFrame#bubbleMinePrivate {
+    border-radius: 12px;
+}
+
+QFrame#bubbleOther {
+    background: #F1F5F9;
+}
+
+QFrame#bubbleMine {
+    background: #2563EB;
+}
+
+QFrame#bubblePrivate {
+    background: #FEF3C7;
+    border: 1px solid #FCD34D;
+}
+
+QFrame#bubbleMinePrivate {
+    background: #B45309;
+}
+
+QLabel#bubbleMeta {
+    background: transparent;
+    font-size: 10px;
+}
+
+QLabel#bubbleText {
+    background: transparent;
+    font-size: 13px;
+}
+
+QFrame#bubbleOther QLabel#bubbleMeta {
+    color: #64748B;
+}
+
+QFrame#bubbleOther QLabel#bubbleText {
+    color: #0F172A;
+}
+
+QFrame#bubbleMine QLabel#bubbleMeta {
+    color: #DBEAFE;
+}
+
+QFrame#bubbleMine QLabel#bubbleText {
+    color: #FFFFFF;
+}
+
+QFrame#bubblePrivate QLabel#bubbleMeta {
+    color: #92400E;
+}
+
+QFrame#bubblePrivate QLabel#bubbleText {
+    color: #78350F;
+}
+
+QFrame#bubbleMinePrivate QLabel#bubbleMeta {
+    color: #FDE68A;
+}
+
+QFrame#bubbleMinePrivate QLabel#bubbleText {
+    color: #FFFFFF;
+}
+
+QLabel#systemBubble {
+    background: #EEF2F7;
+    border-radius: 10px;
+    color: #64748B;
+    font-size: 11px;
+    padding: 4px 10px;
+}
+
+QLabel#systemBubble[alert="true"] {
+    background: #FEF2F2;
+    color: #B91C1C;
+}
+
+QTextEdit#serverLog {
+    background: #0F172A;
+    border: 1px solid #1E293B;
+    border-radius: 8px;
+    color: #E2E8F0;
+    font-family: "Cascadia Mono", "Consolas", "Microsoft YaHei";
+    font-size: 12px;
+    selection-background-color: #334155;
+    selection-color: #FFFFFF;
+}
+
+QStatusBar {
+    background: #FFFFFF;
+    border-top: 1px solid #DCE4F0;
+    min-height: 24px;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    margin: 2px;
+    width: 8px;
+}
+
+QScrollBar::handle:vertical {
+    background: #CBD5E1;
+    border-radius: 3px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #94A3B8;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 8px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #CBD5E1;
+    border-radius: 3px;
+    min-width: 24px;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+}
+
+QToolTip {
+    background: #0F172A;
+    border: 1px solid #1E293B;
+    color: #FFFFFF;
+    padding: 4px 6px;
+}

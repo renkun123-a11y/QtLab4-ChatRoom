@@ -1,0 +1,28 @@
+# qmake / compiler output
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.prl
+*.user
+*.qmake.stash
+Makefile
+Makefile.*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+object_script.*
+
+# local search / tooling
+.vscode/
+.idea/
+*.log
+
+# 实验报告与报告截图保存在本地，不提交到 GitHub
+docs/
+report/
+*.docx
