@@ -47,15 +47,17 @@ signals:
     void listeningChanged(bool listening, quint16 port);
     void statsChanged();
 
+private slots:
+    void onNewConnection();
+    void onReadyRead(int sessionId);
+    void onDisconnected(int sessionId);
+    void onSocketError(int sessionId);
+
 private:
     struct Session;
     struct ParseResult;
     class ParseTask;
 
-    void onNewConnection();
-    void onReadyRead(int sessionId);
-    void onDisconnected(int sessionId);
-    void onSocketError(int sessionId);
     void dispatchFrames(int sessionId);
     void handleParseResult(int sessionId, const ParseResult &result);
     void applyParseResult(int sessionId, const ParseResult &result);
